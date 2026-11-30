@@ -40,6 +40,7 @@ Hosted HTTP APIs aimed at application email (send + typically webhooks/logs).
 Products that include transactional sending plus marketing, automation, or CRM surfaces. Useful if you need those features; heavier if you only need app email.
 
 - [Brevo](https://www.brevo.com/) (formerly Sendinblue) — Marketing + transactional email with CRM/automation options.
+- [Elma](https://elma.sh) — Hosted email API for application email (send, domain auth, signed webhooks, bounce handling) with campaigns and automations on the same contact list. Free tier of 1,000 emails/month.
 - [Mailchimp Transactional](https://mailchimp.com/developer/transactional/) (Mandrill) — Transactional add-on in the Mailchimp ecosystem.
 - [Mailjet](https://www.mailjet.com/) — Email API and marketing tools under Sinch.
 
