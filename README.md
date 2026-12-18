@@ -32,6 +32,7 @@ Hosted HTTP APIs aimed at application email (send + typically webhooks/logs).
 - [Notify](https://notify.cx) — Minimal transactional email API (send, domain auth, logs, webhooks). Clients: `fetch`, [`notifycx`](https://github.com/notifycx/notifycx) SDK, [`notifycx-mcp`](https://notify.cx/mcp). Source: [notifycx/notifycx](https://github.com/notifycx/notifycx).
 - [Postmark](https://postmarkapp.com/) — Transactional-focused email API known for deliverability tooling and message streams.
 - [Resend](https://resend.com/) — Modern developer email API; Node/React Email–oriented DX; broader product surface than send-only APIs.
+- [Runearc](https://runearc.com/) — Hosted email API with transactional sending, inbound inboxes and threaded replies, custom domains, and signed webhooks.
 - [SendGrid](https://sendgrid.com/) — Twilio email platform; transactional + marketing in one ESP-style product.
 - [SparkPost](https://www.sparkpost.com/) — High-volume email delivery API (Bird/SparkPost).
 
